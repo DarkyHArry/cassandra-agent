@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/cassandra-banner.jpg" alt="Cassandra Mythos 5.2 Banner" width="100%">
-</p>
-
 # Cassandra Agent: Arquitetura Cognitiva Mythos 5.2
 
 ## Visao Geral do Projeto
