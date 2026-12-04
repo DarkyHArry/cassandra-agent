@@ -2,7 +2,7 @@
 
 **Restricted cybersecurity intelligence. Advanced reasoning. Verifiable execution.**
 
-Cassandra Overthink is the current identity of the Cassandra project and the team's designation for its most intelligent operational profile. It brings together contextual reasoning, coordinated tool use, technical research and persistent knowledge to carry complex tasks from an initial objective to a checked result.
+Cassandra Overthink is the current identity of the Cassandra project and the team's designation for its most intelligent operational profile. It brings together contextual reasoning, coordinated tool use, technical research and persistent knowledge to carry complex tasks from an initial objective to a checked result. **Cassandra is a hybrid intelligence model:** Overthink combines language-model reasoning with structured execution, knowledge retrieval, persistent memory and evidence-based supervision. Here, “hybrid” describes the complete reasoning and execution architecture; it does not imply a newly trained foundation model.
 
 Cassandra remains a restricted-use project. This repository provides a selective public overview; operational access and sensitive development material remain private.
 
@@ -19,6 +19,23 @@ Its current development focuses on:
 - **Task coordination:** separating independent work while preserving the boundaries of each session.
 - **Evidence-based reporting:** distinguishing observed results, deductions, hypotheses and unresolved questions.
 
+## Hybrid intelligence and NCM research
+
+The hybrid design connects several complementary functions: reasoning interprets the objective; retrieved knowledge supplies relevant procedures; structured execution produces observations; memory preserves deliberately selected knowledge; and supervisory checks help identify discrepancies between an intended action and its recorded outcome.
+
+**NCM studies** explore how evidence-aware supervision can improve task continuity, failure recognition and decisions about when to revise an approach. In the current implementation, NCM is an advisory, heuristic evidence checker. It evaluates completed tool observations and repeated unsuccessful actions; a request to perform an action is not treated as proof that the action happened.
+
+NCM is not a second language model or a calibrated predictor. Its current role does not establish independent cognition, changes to learned model weights or a guarantee of correct reasoning. Broader supervisory behavior remains a research direction requiring reproducible evaluation.
+
+## Autonomy and coordination of other AIs
+
+Cassandra's autonomy is expressed through an execution loop: interpret an objective, identify prerequisites, select capabilities, act, inspect the result and decide whether to continue, change approach or report a blocker. This supports sustained technical work within the permissions and execution limits of the active task.
+
+Cassandra can coordinate AI agents by decomposing a larger objective into independent assignments, writing explicit task instructions, delegating work and reviewing the returned findings before combining them into a result. In the current implementation, delegated agents work with their own prompts and sessions, while shared execution limits constrain the overall operation.
+
+This gives Overthink an orchestration role across specialized lines of investigation: one agent can examine an implementation while another investigates an independent technical question. Cassandra remains responsible for reconciling evidence and identifying unresolved disagreements. A delegated response is a finding to verify, not automatic proof of success.
+
+Coordination of agents does not imply authority over arbitrary external AIs. Access to additional systems depends on explicitly enabled capabilities and authorization. Autonomy remains bounded by the task, available permissions, interruption controls and evidence of progress.
 
 ## MCP in the current Cassandra
 
@@ -39,9 +56,30 @@ Cassandra's development is directed toward authorized work across several connec
 | Blue Team | Defensive investigation, detection analysis and remediation support |
 | Bug Bounty | In-scope vulnerability research, validation and clear reporting |
 | Application security | Code review, root-cause analysis and verification of fixes |
+| Digital forensics | Artifact examination, timeline reconstruction, integrity checks and evidence traceability |
+| Incident response | Event triage, correlation of findings, impact assessment and recovery planning |
+| OSINT | Research using lawfully accessible public sources, source assessment and corroboration |
+| Threat intelligence | Connecting indicators, behaviors and contextual evidence while marking attribution uncertainty |
+| Complex software engineering | Cross-file reasoning, implementation, debugging, testing and architectural analysis |
 | Reverse engineering | Understanding software behavior and documenting technical findings |
 
-Each engagement depends on its authorization, available capabilities and validation requirements.
+Each engagement depends on its authorization, available capabilities and validation requirements. Forensics requires preserved originals, documented handling and appropriate specialist validation; OSINT requires attention to source reliability, privacy and the distinction between observation and attribution. These application areas describe the project's technical scope, not certification or demonstrated mastery of every discipline.
+
+
+## Complex programming and engineering
+
+Overthink is designed to carry programming work across the full problem-solving cycle: understand an existing codebase, trace behavior across components, develop an implementation, inspect failures and verify the resulting behavior.
+
+Its engineering scope includes:
+
+- **Codebase analysis:** following dependencies, interfaces and data flow across multiple files.
+- **Implementation and integration:** translating requirements into working components while respecting established conventions.
+- **Difficult debugging:** investigating state transitions, asynchronous execution, concurrency issues and recovery behavior.
+- **Architecture and refactoring:** assessing trade-offs, preserving contracts and identifying migration risks.
+- **Validation:** using relevant tests, build results and execution evidence to check changes and report remaining limitations.
+- **Technical explanation:** connecting a change to its purpose, observed behavior and practical constraints.
+
+These capabilities depend on the code, execution environment and verification available for each task. Complexity alone is not evidence of correctness, and a successful check supports the behavior it actually exercised.
 
 ## Recent development
 
@@ -74,7 +112,7 @@ Security considerations and the potential for misuse guide the decision to keep 
 
 ### 2028 research hypothesis: 5,000 skills
 
-By 2028, a possible research outcome is a Cassandra capable of selecting and coordinating a curated collection of **5,000 specialized skills**, with substantial preparation for Cybersecurity, Red Team, Blue Team, Bug Bounty and related technical disciplines.
+By 2028, a possible research outcome is a Cassandra capable of selecting and coordinating a curated collection of **5,000 specialized skills**, with substantial preparation for Cybersecurity, Red Team, Blue Team, Bug Bounty, digital forensics, OSINT, incident response and complex software engineering.
 
 This is a forward-looking hypothesis, not a current capability, a confirmed skill count or a delivery commitment.
 
