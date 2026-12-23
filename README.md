@@ -2,6 +2,19 @@
 
 **Restricted cybersecurity intelligence. Advanced reasoning. Verifiable execution.**
 
+## Navigation
+
+- [Intelligence and architecture](#intelligence-grounded-in-evidence)
+- [Hybrid intelligence and NCM](#hybrid-intelligence-and-ncm-research)
+- [Autonomy and agent coordination](#autonomy-and-coordination-of-other-ais)
+- [MCP integrations](#mcp-in-the-current-cassandra)
+- [Applications](#areas-of-application)
+- [Complex engineering](#complex-programming-and-engineering)
+- [Development and reliability](#recent-development)
+- [Reasoning and verification framework](docs/REASONING-AND-VERIFICATION.md)
+- [Research outlook](#private-development-outlook)
+- [Disclosure and attribution](#restricted-access-and-public-disclosure)
+
 Cassandra 5.6 is the current identity of the Cassandra project and the team's designation for its most intelligent operational profile. It brings together contextual reasoning, coordinated tool use, technical research and persistent knowledge to carry complex tasks from an initial objective to a checked result. **Cassandra is a hybrid intelligence model:** Cassandra 5.6 combines language-model reasoning with structured execution, knowledge retrieval, persistent memory and evidence-based supervision. Here, “hybrid” describes the complete reasoning and execution architecture; it does not imply a newly trained foundation model.
 
 Cassandra remains a restricted-use project. This repository provides a selective public overview; operational access and sensitive development material remain private.
