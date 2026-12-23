@@ -2,6 +2,14 @@
 
 **Restricted cybersecurity intelligence. Advanced reasoning. Verifiable execution.**
 
+<div align="center">
+  <video controls width="100%" poster="https://raw.githubusercontent.com/DarkyHArry/cassandra-agent/main/assets/cassandra-banner.jpg">
+    <source src="https://raw.githubusercontent.com/DarkyHArry/cassandra-agent/main/assets/Cassandra5.6_github.mp4" type="video/mp4">
+    Your browser does not support embedded video. <a href="https://github.com/DarkyHArry/cassandra-agent/blob/main/assets/Cassandra5.6_github.mp4">Watch the Cassandra 5.6 teaser</a>.
+  </video>
+  <p><a href="https://github.com/DarkyHArry/cassandra-agent/blob/main/assets/Cassandra5.6_github.mp4">Cassandra 5.6 — Official Teaser (20 seconds)</a></p>
+</div>
+
 ## Navigation
 
 - [Intelligence and architecture](#intelligence-grounded-in-evidence)
