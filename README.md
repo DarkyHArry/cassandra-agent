@@ -3,11 +3,10 @@
 **Restricted cybersecurity intelligence. Advanced reasoning. Verifiable execution.**
 
 <div align="center">
-  <video controls width="100%" poster="https://raw.githubusercontent.com/DarkyHArry/cassandra-agent/main/assets/cassandra-banner.jpg">
-    <source src="https://raw.githubusercontent.com/DarkyHArry/cassandra-agent/main/assets/Cassandra5.6_github.mp4" type="video/mp4">
-    Your browser does not support embedded video. <a href="https://github.com/DarkyHArry/cassandra-agent/blob/main/assets/Cassandra5.6_github.mp4">Watch the Cassandra 5.6 teaser</a>.
-  </video>
-  <p><a href="https://github.com/DarkyHArry/cassandra-agent/blob/main/assets/Cassandra5.6_github.mp4">Cassandra 5.6 — Official Teaser (20 seconds)</a></p>
+  <a href="https://youtu.be/ujldQYsr10k?is=yVEdgh564-JU_10J">
+    <img src="https://img.youtube.com/vi/ujldQYsr10k/maxresdefault.jpg" alt="Cassandra 5.6 — Official Teaser (20 seconds)" width="100%">
+  </a>
+  <p><a href="https://youtu.be/ujldQYsr10k?is=yVEdgh564-JU_10J">Cassandra 5.6 — Official Teaser (20 seconds)</a></p>
 </div>
 
 ## Navigation
