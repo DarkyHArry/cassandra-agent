@@ -1,14 +1,14 @@
-# Cassandra Overthink
+# Cassandra 5.6
 
 **Restricted cybersecurity intelligence. Advanced reasoning. Verifiable execution.**
 
-Cassandra Overthink is the current identity of the Cassandra project and the team's designation for its most intelligent operational profile. It brings together contextual reasoning, coordinated tool use, technical research and persistent knowledge to carry complex tasks from an initial objective to a checked result. **Cassandra is a hybrid intelligence model:** Overthink combines language-model reasoning with structured execution, knowledge retrieval, persistent memory and evidence-based supervision. Here, “hybrid” describes the complete reasoning and execution architecture; it does not imply a newly trained foundation model.
+Cassandra 5.6 is the current identity of the Cassandra project and the team's designation for its most intelligent operational profile. It brings together contextual reasoning, coordinated tool use, technical research and persistent knowledge to carry complex tasks from an initial objective to a checked result. **Cassandra is a hybrid intelligence model:** Cassandra 5.6 combines language-model reasoning with structured execution, knowledge retrieval, persistent memory and evidence-based supervision. Here, “hybrid” describes the complete reasoning and execution architecture; it does not imply a newly trained foundation model.
 
 Cassandra remains a restricted-use project. This repository provides a selective public overview; operational access and sensitive development material remain private.
 
 ## Intelligence grounded in evidence
 
-Overthink emphasizes the quality of decisions across an entire task: understanding the objective, selecting relevant knowledge, acting on the available evidence, diagnosing failures and checking the outcome.
+Cassandra 5.6 emphasizes the quality of decisions across an entire task: understanding the objective, selecting relevant knowledge, acting on the available evidence, diagnosing failures and checking the outcome.
 
 Its current development focuses on:
 
@@ -33,7 +33,7 @@ Cassandra's autonomy is expressed through an execution loop: interpret an object
 
 Cassandra can coordinate AI agents by decomposing a larger objective into independent assignments, writing explicit task instructions, delegating work and reviewing the returned findings before combining them into a result. In the current implementation, delegated agents work with their own prompts and sessions, while shared execution limits constrain the overall operation.
 
-This gives Overthink an orchestration role across specialized lines of investigation: one agent can examine an implementation while another investigates an independent technical question. Cassandra remains responsible for reconciling evidence and identifying unresolved disagreements. A delegated response is a finding to verify, not automatic proof of success.
+This gives Cassandra 5.6 an orchestration role across specialized lines of investigation: one agent can examine an implementation while another investigates an independent technical question. Cassandra remains responsible for reconciling evidence and identifying unresolved disagreements. A delegated response is a finding to verify, not automatic proof of success.
 
 Coordination of agents does not imply authority over arbitrary external AIs. Access to additional systems depends on explicitly enabled capabilities and authorization. Autonomy remains bounded by the task, available permissions, interruption controls and evidence of progress.
 
@@ -68,7 +68,7 @@ Each engagement depends on its authorization, available capabilities and validat
 
 ## Complex programming and engineering
 
-Overthink is designed to carry programming work across the full problem-solving cycle: understand an existing codebase, trace behavior across components, develop an implementation, inspect failures and verify the resulting behavior.
+Cassandra 5.6 is designed to carry programming work across the full problem-solving cycle: understand an existing codebase, trace behavior across components, develop an implementation, inspect failures and verify the resulting behavior.
 
 Its engineering scope includes:
 
@@ -104,6 +104,21 @@ Current evaluation includes execution lifecycle checks, interruption handling, s
 
 Sensitive incident details and operational procedures are excluded from this public overview.
 
+## Cassandra 5.6: reasoning and reliability direction
+
+Cassandra 5.6 places greater emphasis on solving complex tasks as verifiable workflows rather than isolated model responses. The public architecture direction is organized around six complementary stages:
+
+1. **Objective modeling:** extract the requested outcome, constraints, assumptions and acceptance conditions.
+2. **Decomposition:** divide complex work into bounded subtasks with explicit dependencies and completion criteria.
+3. **Evidence gathering:** retrieve relevant context and approved tool observations while preserving source provenance.
+4. **Reasoned execution:** choose an approach, act within granted permissions and record the result of each operation.
+5. **Verification and recovery:** compare observed results with acceptance conditions, diagnose discrepancies and revise or stop when necessary.
+6. **Synthesis:** consolidate verified findings, unresolved uncertainty and next actions into a traceable report.
+
+The design also prioritizes context compaction, session isolation, controlled memory updates, idempotent retries where supported, cancellation propagation and explicit handling of unavailable capabilities. These are engineering priorities, not claims that every workflow is infallible.
+
+A public engineering note describes the proposed control flow and an evaluation plan. It separates capabilities already described by the project from improvements that still require implementation and reproducible testing: [Reasoning and Verification](docs/REASONING-AND-VERIFICATION.md).
+
 ## Private development outlook
 
 Upcoming development is expected to proceed through private evaluation milestones, with attention to reasoning consistency, skill selection, coordination and operational control. Release timing remains conditional on the results of those evaluations.
@@ -120,7 +135,7 @@ Reaching that scale meaningfully would require more than collecting documents: s
 
 ## Restricted access and public disclosure
 
-Cassandra Overthink is intended for explicitly authorized research and technical work. Access remains controlled, and sensitive capabilities are evaluated privately before any disclosure decision.
+Cassandra 5.6 is intended for explicitly authorized research and technical work. Access remains controlled, and sensitive capabilities are evaluated privately before any disclosure decision.
 
 Public updates will describe development direction and appropriately qualified findings. Internal implementation, operational configurations, access material and sensitive research details remain confidential.
 
@@ -128,8 +143,8 @@ This repository is a documentation surface, not a distribution of the restricted
 
 ## Legacy attribution
 
-The legacy technical material in [`cassandra-skill/`](cassandra-skill/) is attributed to the [Decepticon project](https://github.com/BitterSecurity/Decepticon), maintained by [BitterSecurity](https://github.com/BitterSecurity). It is retained as historical reference material from earlier testing cycles. This attribution does not imply current operational use or endorsement of Overthink.
+The legacy technical material in [`cassandra-skill/`](cassandra-skill/) is attributed to the [Decepticon project](https://github.com/BitterSecurity/Decepticon), maintained by [BitterSecurity](https://github.com/BitterSecurity). It is retained as historical reference material from earlier testing cycles. This attribution does not imply current operational use or endorsement of Cassandra 5.6.
 
 ---
 
-*Public overview updated December 3, 2026. Capabilities, reported incidents and research projections are described with their respective limits of evidence.*
+*Public overview updated December 23, 2026. Capabilities, reported incidents and research projections are described with their respective limits of evidence.*
